@@ -1,6 +1,6 @@
 # 🐟 Fisher
 ---
-**Fisher (__Fi__le Ha__sh__ Check__er__) is a tool that verifies the file originality using hashing algorithm (sha256)**
+**Fisher (<ins>Fi</ins>le Ha<ins>sh</ins> Check<ins>er</ins>) is a tool that verifies the file originality using hashing algorithm (sha256)**
 ---
 
 ---
