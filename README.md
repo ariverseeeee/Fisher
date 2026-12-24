@@ -1,4 +1,4 @@
-# 🐟 Fisher
+# 🐟 Fisher Tool
 ---
 **Fisher (<ins>Fi</ins>le Ha<ins>sh</ins> Check<ins>er</ins>) is a tool that verifies the file originality using hashing algorithm (sha256)**
 ---
